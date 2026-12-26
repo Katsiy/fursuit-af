@@ -1,0 +1,32 @@
+# Secrets, firmware, and EEPROM backups (NEVER COMMIT)
+*.bin
+*.BIN
+*key*.txt
+blindkey/
+lumix-fw/
+*EEPROM*
+S5M2*.TXT
+S5M2X*.TXT
+
+# Private datasets & calibration images
+dataset/
+calib_imgs/
+dataset_raw/
+*.jpg
+*.jpeg
+*.png
+*.MOV
+*.MP4
+
+# Compiler intermediates & local artifacts
+nbg_out/
+nbg_out_nbg_viplite*/
+*.o
+*.a
+*.so
+*.log
+__pycache__/
+*.pyc
+.venv/
+runs/
+*.bak
