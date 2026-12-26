@@ -96,5 +96,6 @@ sha256sum -c SHA256SUMS.txt
 ```
 
 ## 致谢
+- [`ye602a/FurryKON`](https://github.com/ye602a/FurryKON)：兽装眼部锁定状态机、特写保护与温和亮度/对比度增强设计思路均受其启发。
 - [`1RHorizon/lumix-s5m2x-ai-af`](https://github.com/1RHorizon/lumix-s5m2x-ai-af)：S5M2/S5M2X 精确机内解码契约、`verify_vpmn.py`、`pack_full_upd.py` 与 `α=1.50` 锐化思路。
 - [`doubleloves/lumix-s5m2x-research`](https://github.com/doubleloves/lumix-s5m2x-research)：LUMIX S5M2X 容器、VIPNano-DI 与 PTP 协议基础研究。

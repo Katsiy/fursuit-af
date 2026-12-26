@@ -9,6 +9,7 @@
    - The `s5m2_yolox320_vip_v4` and `s5m2_yolox320_kd` architectures are independent PyTorch implementations using `torchvision` MobileNetV2 features; they contain no Ultralytics architecture code or weights (knowledge distillation consumed offline bounding-box predictions only).
 
 3. **Community Research Acknowledgements (no code/binaries vendored)**
+   - [`ye602a/FurryKON`](https://github.com/ye602a/FurryKON) — inspiration for the fursuit eye-lock state machine, close-up guard, and color-preserving augmentation design.
    - [`1RHorizon/lumix-s5m2x-ai-af`](https://github.com/1RHorizon/lumix-s5m2x-ai-af) — on-camera VPMN decode contract documentation, `verify_vpmn.py`, and `pack_full_upd.py` reference.
    - [`doubleloves/lumix-s5m2x-research`](https://github.com/doubleloves/lumix-s5m2x-research) — LUMIX container, VIPNano-DI, and vendor PTP protocol research.
    - Panasonic and LUMIX are trademarks of Panasonic Holdings Corporation. This project is independent and unaffiliated with Panasonic.
